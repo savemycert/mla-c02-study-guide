@@ -368,7 +368,7 @@ For many more, with the same explanation on every option, use the [MLA-C02 pract
 
 **A data science team trains dozens of model candidates each week in SageMaker AI and records results in a shared spreadsheet. Last month nobody could tell which hyperparameters and dataset produced the model that went to production. The team wants an open-source-compatible tool to record every run, compare runs side by side, and register the best model. Which solution meets these requirements with the LEAST operational overhead?** Choose one.
 
-- **a.** Store each run's parameters and metrics as items in Amazon DynamoDB behind an Amazon QuickSight dashboard
+- **a.** Store each run's parameters and metrics as items in Amazon DynamoDB behind an AWS Quick dashboard
 - **b.** Log each run's parameters, metrics and artifacts to a managed MLflow App in SageMaker AI
 - **c.** Run the open-source MLflow tracking server on Amazon EC2 with an Amazon RDS backend store and S3 artifacts
 - **d.** Write each run's parameters and metrics to Amazon CloudWatch Logs and query them with Logs Insights
@@ -385,7 +385,7 @@ For many more, with the same explanation on every option, use the [MLA-C02 pract
 
 **The concept.** Managed MLflow on SageMaker AI is the AWS-managed experiment tracker for reproducible ML work.
 
-**Why this is correct.** Reproducibility needs every run's inputs (parameters, data, code) and outputs (metrics, artifacts) recorded in one place where runs can be compared. Both open-source MLflow on EC2 and managed MLflow on SageMaker AI give that with the MLflow APIs, so the qualifier decides: the managed MLflow App removes the server, database and patching work, and integrates with SageMaker Model Registry. CloudWatch Logs or DynamoDB with QuickSight store fragments and leave the team to build comparison and registration themselves.
+**Why this is correct.** Reproducibility needs every run's inputs (parameters, data, code) and outputs (metrics, artifacts) recorded in one place where runs can be compared. Both open-source MLflow on EC2 and managed MLflow on SageMaker AI give that with the MLflow APIs, so the qualifier decides: the managed MLflow App removes the server, database and patching work, and integrates with SageMaker Model Registry. CloudWatch Logs or DynamoDB with AWS Quick store fragments and leave the team to build comparison and registration themselves.
 
 **How to reason it out**
 
